@@ -1,0 +1,53 @@
+{
+  "eyebrow": "Cuidado de la piel",
+  "banner_bg": "img/zonolive-fondo.jpg",
+  "lead": "Conoce Zonolive: aceite de oliva extra virgen ozonizado, un producto chileno para rostro y cuerpo. Frasco de 50 ml con atomizador.",
+  "apoyo": {
+    "titulo": "Un apoyo para el cuidado diario de la piel con:",
+    "items": [
+      "Psoriasis",
+      "Dermatitis",
+      "Acné",
+      "Rosácea",
+      "Piel seca",
+      "Hongos"
+    ],
+    "nota": "Es un complemento de cuidado, no un medicamento: no cura ni reemplaza el tratamiento indicado por tu médico o dermatólogo."
+  },
+  "benefits_titulo": "Cómo te ayuda Zonolive",
+  "benefits": [
+    {
+      "titulo": "Hidrata.",
+      "texto": "Ayuda a hidratar la piel de rostro y cuerpo."
+    },
+    {
+      "titulo": "Suaviza la descamación.",
+      "texto": "Pensado para pieles secas o que se descaman."
+    },
+    {
+      "titulo": "Uñas y pies.",
+      "texto": "Como complemento en el cuidado de uñas y pies con hongos, ayuda a mejorar el aspecto de las uñas y de la piel que las rodea."
+    },
+    {
+      "titulo": "Cuero cabelludo.",
+      "texto": "También puedes aplicarlo en el cuero cabelludo."
+    },
+    {
+      "titulo": "Frasco de 50 ml.",
+      "texto": "Con atomizador, fácil de aplicar."
+    },
+    {
+      "titulo": "Producto chileno.",
+      "texto": "Elaborado con aceite de oliva extra virgen ozonizado."
+    }
+  ],
+  "research_titulo": "Qué dicen los estudios sobre el aceite ozonizado",
+  "research_parrafo": "El aceite ozonizado ha mostrado actividad antifúngica en estudios de laboratorio. Un estudio publicado en 2024 en la revista Biomolecules observó que el aceite de oliva extra virgen ozonizado redujo la viabilidad del hongo Candida albicans y la formación de sus biopelículas en cultivos. Por eso se usa como complemento en el cuidado de uñas y pies con hongos.",
+  "research_caveat": "Son resultados de laboratorio (in vitro), no en personas, y no corresponden necesariamente a este producto. Si tienes una condición de la piel o de las uñas, consulta a tu médico o dermatólogo. Si tu piel es sensible, prueba primero en una zona pequeña y suspende su uso si notas molestias.",
+  "research_link_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11591682/",
+  "research_link_texto": "Ver el estudio (Biomolecules, 2024)",
+  "related": [
+    "crema-lanolina",
+    "gel-aloe-vera"
+  ]
+}

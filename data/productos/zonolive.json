@@ -1,0 +1,22 @@
+{
+  "nombre": "Zonolive, aceite de oliva ozonizado",
+  "categoria": "cuidado",
+  "resumen": "Aceite de oliva extra virgen ozonizado, un producto chileno para el cuidado diario de la piel.",
+  "formatos": [
+    "50 ml"
+  ],
+  "foto": "img/producto-zonolive.webp",
+  "foto_cutout": "img/zonolive-sinfondo.webp",
+  "beneficios": [
+    "Ayuda a hidratar la piel",
+    "Suaviza la descamación",
+    "Para rostro, cuerpo y cuero cabelludo",
+    "Mejora el aspecto de las uñas y la piel que las rodea",
+    "Aceite de oliva extra virgen ozonizado",
+    "Producto chileno"
+  ],
+  "etiqueta": "Nuevo",
+  "agotado": false,
+  "visible": true,
+  "orden": 9
+}

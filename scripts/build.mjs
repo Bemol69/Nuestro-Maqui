@@ -349,6 +349,22 @@ function buildHome() {
 }
 
 // ---------- 5. Páginas de producto ----------
+function apoyoSection(partial) {
+  const a = partial.apoyo;
+  if (!a) return '';
+  return `
+  <section class="apoyo">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>${esc(a.titulo)}</h2>
+      </div>
+      <ul class="apoyo-chips reveal">
+        ${a.items.map((i) => `<li>${checkIcon}${esc(i)}</li>`).join('')}
+      </ul>
+      <p class="apoyo-nota reveal">${esc(a.nota)}</p>
+    </div>
+  </section>`;
+}
 function benefitsSection(p, partial) {
   const items = partial.benefits.map((b) => `
         <div class="benefit">
@@ -460,6 +476,7 @@ function buildProducto(p) {
     </a>
   </div>
   ${productBanner(p, partial)}
+  ${apoyoSection(partial)}
   ${benefitsSection(p, partial)}
   ${researchSection(partial)}
   ${relatedSection(partial)}
